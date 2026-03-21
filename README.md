@@ -3,9 +3,18 @@
 ## Overview
 This Terraform configuration deploys a basic AWS infrastructure with:
 - VPC
-- Subnets
-- Internet Gateway
-- EC2 instance
+- IGW
+- Public Subnets
+- Private Subnets
+- Database Subnets
+- Public Route Tabels
+- Private Route Tabels
+- Database Route Tabels
+- Public Route
+- Elastic IP
+- NAT gateway
+- Private egress route through NAT
+- Database egress route through NAT
 
 ---
 
