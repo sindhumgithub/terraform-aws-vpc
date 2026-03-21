@@ -64,5 +64,4 @@ output "subnet_id" {
 ```
 
 ## Architecture Diagram
-
-![Architecture](./roboshop.png)
+![Architecture](architecture.png)
